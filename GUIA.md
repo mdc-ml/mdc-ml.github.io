@@ -27,7 +27,7 @@ cd ~/software/mdc-ml.github.io
    git push
    ```
 
-6. Esperar uno o dos minutos y mirar la página en https://mdc-ml.github.io. El avance se ve en la pestaña [Actions](https://github.com/mdc-ml/mdc-ml.github.io/actions). Si aparece la versión anterior, recargar con Cmd+Shift+R o esperar 10 minutos.
+6. Esperar uno o dos minutos y mirar la página en https://mdc-ml.cl. El avance se ve en la pestaña [Actions](https://github.com/mdc-ml/mdc-ml.github.io/actions). Si aparece la versión anterior, recargar con Cmd+Shift+R o esperar 10 minutos.
 
 En varias páginas, la línea `descripcion` del encabezado repite una fecha o una frase del texto. Es lo que muestran los buscadores y WhatsApp, por lo que se actualiza junto con el texto.
 

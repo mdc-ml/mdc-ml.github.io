@@ -10,7 +10,7 @@ project:
     - "estilos/**"
 
 website:
-  site-url: &url https://mdc-ml.github.io
+  site-url: &url https://mdc-ml.cl
   # El menú y el pie son propios (uno por idioma), no los de Quarto.
   navbar: false
   search: false
