@@ -3,3 +3,38 @@ title: "¿Cómo elegimos? Métodos para estudiar las decisiones de las personas"
 seccion: actividades.qmd
 equivalente: ../en/seminar-2027.qmd
 ---
+
+Seminario del proyecto Fondecyt de Iniciación 11260160
+
+**Fecha:** miércoles 17 de marzo de 2027\
+**Hora:** 9:00 a 13:00\
+**Lugar:** Auditorio de la Facultad de Ciencias Económicas y Administrativas (FACEA), Universidad Católica de la Santísima Concepción, Concepción
+
+El seminario reúne a investigadores que estudian cómo las personas toman decisiones y cómo se pueden medir sus preferencias. Las charlas están dirigidas a un público amplio, por lo que no se requieren conocimientos previos de los métodos. Las charlas serán en español.
+
+## Programa
+
+| Hora | Actividad |
+|---|---|
+| 9:00 | Apertura |
+| 9:10 | Primera charla invitada |
+| 9:40 | Segunda charla invitada |
+| 10:10 | Tercera charla invitada |
+| 10:40 | Café |
+| 11:10 | Cuarta charla invitada |
+| 11:40 | Resultados del primer año del proyecto, José Ignacio Hernández |
+| 12:20 | Cierre |
+
+: {tbl-colwidths="[20,80]"}
+
+Los expositores se anunciarán en esta página.
+
+## Asistencia
+
+La asistencia requiere inscripción previa. El enlace de inscripción se habilitará pronto en esta página.
+
+## Organización
+
+José Ignacio Hernández, Frank Huancollo y Natalya Troncoso.
+
+Consultas: [johernandez@ucsc.cl](mailto:johernandez@ucsc.cl)

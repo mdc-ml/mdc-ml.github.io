@@ -2,3 +2,9 @@
 title: "Actividades"
 equivalente: ../en/activities.qmd
 ---
+
+## Próxima actividad
+
+**¿Cómo elegimos? Métodos para estudiar las decisiones de las personas.** Seminario del proyecto. Miércoles 17 de marzo de 2027, 9:00 a 13:00, Concepción.
+
+[Ver detalles](seminario-2027.qmd){.boton}

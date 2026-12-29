@@ -2,3 +2,24 @@
 title: "Team"
 equivalente: ../es/equipo.qmd
 ---
+
+## José Ignacio Hernández
+**Principal investigator**
+
+Assistant Professor at the Department of Auditing and Information Systems, Faculty of Economic and Administrative Sciences, Universidad Católica de la Santísima Concepción. PhD from Delft University of Technology (the Netherlands). His research addresses choice models, economic valuation and machine learning, with applications in the environment, energy and public policy.
+
+[ORCID](https://orcid.org/0000-0003-0490-4042)
+
+## Frank Huancollo Rivera
+**Research assistant**
+
+PhD student in Business Administration at Universidad Católica de la Santísima Concepción.
+
+## Natalya Troncoso
+**Research assistant**
+
+Engineer in Information and Management Control, Universidad Católica de la Santísima Concepción.
+
+## Contact
+
+For enquiries about the project, please write to José Ignacio Hernández: [johernandez@ucsc.cl](mailto:johernandez@ucsc.cl)

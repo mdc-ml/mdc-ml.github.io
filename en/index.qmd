@@ -1,4 +1,32 @@
 ---
-title: "Home"
+title: "How do we allocate a scarce resource across many uses?"
+titulo-pestana: Home
+inicio: true
 equivalente: ../es/index.qmd
 ---
+
+![](../recursos/barras.svg){.barras fig-alt="Five bars of the same length, each divided differently among several uses. In all of them at least one use is missing."}
+
+::::: {.dos-columnas}
+:::: {.columna}
+A household decides which foods to buy and how much to spend on each of them. A person decides which activities to do during the day and how many hours to spend on each. In both cases several options are chosen at once, others are left out, and the total cannot exceed a limit (the income of the month or the 24 hours of the day).
+::::
+
+:::: {.columna}
+This project develops machine learning methods to study this type of decision. Economics already has models to analyse them, but these models require the researcher to define beforehand how preferences are formed. Our aim is to let the data help to define them, while keeping the rules of economic theory.
+
+[About the project](project.qmd){.boton}
+::::
+:::::
+
+## First result
+
+The DCC-NN (Discrete-Continuous Choice Neural Network) is a model that incorporates a neural network into an economic model of demand. The paper that presents it is available as a preprint on arXiv.
+
+[See the preprint](publications.qmd){.enlace}
+
+## Seminar, 17 March 2027 {.franja-seminario}
+
+The project organises a seminar in Concepción, Chile, with four invited speakers and a presentation of the results of the first year.
+
+[See the seminar](seminar-2027.qmd){.boton}

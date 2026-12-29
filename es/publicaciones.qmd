@@ -2,3 +2,42 @@
 title: "Publicaciones y presentaciones"
 equivalente: ../en/publications.qmd
 ---
+
+## Preprint
+
+### The Discrete-Continuous Choice Neural Network ([DCC-NN]{.junto}): A Neural Network-Assisted Kuhn-Tucker Demand Model {lang="en"}
+
+José Ignacio Hernández (2026). arXiv:2612.29377.
+
+[Leer en arXiv](https://arxiv.org/abs/2612.29377){.boton}
+
+**Resumen.** Los modelos de demanda de Kuhn-Tucker, tales como el modelo MDCEV ([*multiple discrete-continuous extreme value*]{lang="en"}), exigen que el analista fije de antemano la utilidad base de cada bien. Si esta se especifica mal, el error se traslada a la demanda predicha, las elasticidades y las medidas de bienestar. Este artículo propone la DCC-NN, que agrega a la utilidad base del MDCEV una red neuronal compartida entre los bienes. El modelo mantiene la verosimilitud, el término de error y la restricción presupuestaria del MDCEV, y lo contiene como caso particular.
+
+La DCC-NN se compara con el MDCEV en ocho bases de datos sintéticas y en tres bases observadas (uso del tiempo en el Reino Unido, recreación en Canadá y gasto en alimentos en Chile), cada una con una base gemela de elecciones simuladas. Donde solo la utilidad base del MDCEV está mal especificada, la DCC-NN recupera entre 77% y 91% de la log-verosimilitud que el MDCEV pierde frente al modelo verdadero. Donde el MDCEV está bien especificado, el procedimiento no selecciona ninguna red. En los datos observados, la DCC-NN ajusta mejor en uso del tiempo y en gasto en alimentos, y no se distingue del MDCEV en recreación. Donde los precios varían, ambos modelos entregan casi las mismas medidas de bienestar y elasticidades. Estos resultados suponen utilidad aditivamente separable y errores Gumbel independientes e idénticamente distribuidos.
+
+### Cómo citar
+
+Hernández, J. I. (2026). [*The Discrete-Continuous Choice Neural Network (DCC-NN): A Neural Network-Assisted Kuhn-Tucker Demand Model*]{lang="en"}. arXiv:2612.29377. [https://doi.org/10.48550/arXiv.2612.29377](https://doi.org/10.48550/arXiv.2612.29377)
+
+```bibtex
+@misc{hernandez2026dccnn,
+  title         = {The Discrete-Continuous Choice Neural Network ({DCC-NN}): A Neural Network-Assisted {Kuhn-Tucker} Demand Model},
+  author        = {Hern{\'a}ndez, Jos{\'e} Ignacio},
+  year          = {2026},
+  eprint        = {2612.29377},
+  archivePrefix = {arXiv},
+  primaryClass  = {econ.EM},
+  doi           = {10.48550/arXiv.2612.29377}
+}
+```
+
+El preprint se distribuye con licencia CC BY 4.0.
+
+## Presentaciones
+
+- **26 de noviembre de 2026.** [*Neural Networks with an Economist's Rules: An Interpretable Model for Multiple Consumption Choices*]{lang="en"}. Seminario del Departamento de Economía, Universidad de Concepción.
+- **20 de noviembre de 2026.** [*A machine learning approach to territorial heterogeneity in household consumption: The Discrete-Continuous Choice Neural Network (DCC-NN)*]{lang="en"}. Congreso SOCHER 2026, Universidad Católica del Norte, Coquimbo.
+
+## Código y datos
+
+El código de la DCC-NN se publicará junto con la versión del artículo en revista. Los datos observados provienen de terceros, y su uso está sujeto a las condiciones de cada fuente.

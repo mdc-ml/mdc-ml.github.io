@@ -3,3 +3,38 @@ title: "How do we choose? Methods to study people's decisions"
 seccion: activities.qmd
 equivalente: ../es/seminario-2027.qmd
 ---
+
+Seminar of the Fondecyt de Iniciación project 11260160
+
+**Date:** Wednesday 17 March 2027\
+**Time:** 9:00 to 13:00 (local time)\
+**Venue:** Auditorium of the Faculty of Economic and Administrative Sciences (FACEA), Universidad Católica de la Santísima Concepción, Concepción, Chile
+
+The seminar brings together researchers who study how people make decisions and how their preferences can be measured. The talks are aimed at a broad audience, so that no previous knowledge of the methods is required. The talks will be given in Spanish.
+
+## Programme
+
+| Time | Activity |
+|---|---|
+| 9:00 | Opening |
+| 9:10 | First invited talk |
+| 9:40 | Second invited talk |
+| 10:10 | Third invited talk |
+| 10:40 | Coffee break |
+| 11:10 | Fourth invited talk |
+| 11:40 | Results of the first year of the project, José Ignacio Hernández |
+| 12:20 | Closing |
+
+: {tbl-colwidths="[20,80]"}
+
+The speakers will be announced on this page.
+
+## Attendance
+
+Attendance requires prior registration. The registration link will be available soon on this page.
+
+## Organisation
+
+José Ignacio Hernández, Frank Huancollo and Natalya Troncoso.
+
+Enquiries: [johernandez@ucsc.cl](mailto:johernandez@ucsc.cl)

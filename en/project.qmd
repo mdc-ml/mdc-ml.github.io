@@ -2,3 +2,53 @@
 title: "Project"
 equivalente: ../es/proyecto.qmd
 ---
+
+## What we study
+
+Many everyday decisions combine two questions: what to choose, and how much of each thing. A household, for instance, may heat its home with electricity, gas or firewood, use more than one source, and spend a different amount on each. These decisions are known as multiple discrete-continuous (MDC) choices.
+
+Understanding these choices allows us to answer questions of public interest. For instance, how the consumption of a household changes when the price of a food rises, or how much people value access to a recreation site.
+
+![Photo: J. Triepke, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Produce_section_-_vegetables_(25785723674).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.en), cropped.](../recursos/foto-supermercado.jpg){fig-alt="Vegetable section of a supermarket, with some crates full, others half full and others nearly empty."}
+
+## What the problem is
+
+The models used to study these choices (the so-called Kuhn-Tucker models) are based on consumer theory. As a result, their predictions respect the budget and allow us to measure people's welfare. However, they depend on assumptions made by the researcher, such as the way in which the characteristics of a household influence its preferences. If those assumptions are incorrect, the conclusions may be incorrect as well.
+
+Machine learning offers the opposite alternative: it identifies patterns directly from the data, with fewer assumptions. In contrast, its usual methods do not consider the budget or economic theory, and their results are more difficult to interpret.
+
+## What we aim for
+
+The general objective is to investigate the extent to which machine learning methods can be developed to analyse MDC choices, and the extent to which such methods outperform conventional econometric models. To do so, the project has three specific objectives:
+
+1. To develop a machine learning model for MDC data that considers their main characteristics: the existence of a budget and of options that are not chosen.
+2. To investigate the extent to which interpretable machine learning methods can be used with MDC data, and what they allow us to learn about people's behaviour.
+3. To develop a systematic approach to evaluate these models, with Kuhn-Tucker models as the benchmark.
+
+## How we do it
+
+The project is organised in three stages, one per year:
+
+| Stage | Period | What is done |
+|---|---|---|
+| 1. Model | April 2026 to March 2027 | Development of a machine learning model for MDC data, and its comparison with conventional models on simulated and observed data |
+| 2. Interpretation | April 2027 to March 2028 | Use of methods that explain what the model has learned, and comparison with what conventional models show |
+| 3. Evaluation | April 2028 to March 2029 | Framework for the systematic evaluation of both types of models, and agenda for further research |
+
+: {tbl-colwidths="[31,24,45]"}
+
+The main result of the first stage is the DCC-NN (see [Publications and talks](publications.qmd)).
+
+## Project details
+
+| | |
+|---|---|
+| Official title | *Developing Machine Learning Methods to Analyze Discrete-Continuous Choices* |
+| Grant scheme | Fondecyt de Iniciación en Investigación 2026 (grant for early-career researchers, Chile) |
+| Grant number | 11260160 |
+| Principal investigator | José Ignacio Hernández Hernández |
+| Host institution | Universidad Católica de la Santísima Concepción |
+| Period | 1 April 2026 to 31 March 2029 |
+| Funding | Agencia Nacional de Investigación y Desarrollo (ANID), Chile |
+
+: {tbl-colwidths="[36,64]"}

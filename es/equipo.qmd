@@ -2,3 +2,24 @@
 title: "Equipo"
 equivalente: ../en/team.qmd
 ---
+
+## José Ignacio Hernández
+**Investigador responsable**
+
+Profesor Asistente del Departamento de Auditoría y Sistemas de Información, Facultad de Ciencias Económicas y Administrativas, Universidad Católica de la Santísima Concepción. Doctor por la Universidad Técnica de Delft (Países Bajos). Su investigación aborda los modelos de elección, la valoración económica y el aprendizaje automático, con aplicaciones en medio ambiente, energía y políticas públicas.
+
+[ORCID](https://orcid.org/0000-0003-0490-4042)
+
+## Frank Huancollo Rivera
+**Ayudante de investigación**
+
+Estudiante del Doctorado en Administración de la Universidad Católica de la Santísima Concepción.
+
+## Natalya Troncoso
+**Ayudante de investigación**
+
+Ingeniera en Información y Control de Gestión, Universidad Católica de la Santísima Concepción.
+
+## Contacto
+
+Para consultas sobre el proyecto, escribir a José Ignacio Hernández: [johernandez@ucsc.cl](mailto:johernandez@ucsc.cl)

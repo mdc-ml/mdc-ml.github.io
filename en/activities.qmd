@@ -2,3 +2,9 @@
 title: "Activities"
 equivalente: ../es/actividades.qmd
 ---
+
+## Next activity
+
+**How do we choose? Methods to study people's decisions.** Project seminar. Wednesday 17 March 2027, 9:00 to 13:00, Concepción, Chile.
+
+[See details](seminar-2027.qmd){.boton}
