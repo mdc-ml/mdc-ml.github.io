@@ -1,0 +1,46 @@
+name: Publicar el sitio
+
+# Cada push a main genera el sitio. Solo se publica si la variable PUBLICAR
+# del repositorio (Settings > Secrets and variables > Actions) vale "true".
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  generar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: quarto-dev/quarto-actions/setup@v2
+        with:
+          version: 1.11.10
+      - name: Generar el sitio
+        run: quarto render
+      - name: Revisar pendientes
+        run: .github/scripts/revisar-pendientes.sh
+      - uses: actions/upload-pages-artifact@v5
+        if: vars.PUBLICAR == 'true'
+        with:
+          path: _site
+
+  publicar:
+    needs: generar
+    if: vars.PUBLICAR == 'true' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.despliegue.outputs.page_url }}
+    steps:
+      - id: despliegue
+        uses: actions/deploy-pages@v5

@@ -1,0 +1,4 @@
+---
+title: "Inicio"
+equivalente: ../en/index.qmd
+---

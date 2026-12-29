@@ -1,0 +1,4 @@
+---
+title: "Publicaciones y presentaciones"
+equivalente: ../en/publications.qmd
+---

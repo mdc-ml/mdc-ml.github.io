@@ -1,0 +1,4 @@
+---
+title: "Proyecto"
+equivalente: ../en/project.qmd
+---

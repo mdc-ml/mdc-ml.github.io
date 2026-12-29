@@ -1,0 +1,4 @@
+---
+title: "¿Cómo elegimos? Métodos para estudiar las decisiones de las personas"
+equivalente: ../en/seminar-2027.qmd
+---

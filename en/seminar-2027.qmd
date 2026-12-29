@@ -1,0 +1,4 @@
+---
+title: "How do we choose? Methods to study people's decisions"
+equivalente: ../es/seminario-2027.qmd
+---

@@ -1,0 +1,4 @@
+---
+title: "Equipo"
+equivalente: ../en/team.qmd
+---

@@ -1,0 +1,4 @@
+---
+title: "Aprendizaje automático para elecciones discreto-continuas"
+lang: es
+---

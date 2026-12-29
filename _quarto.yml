@@ -1,0 +1,21 @@
+project:
+  type: website
+  output-dir: _site
+  render:
+    - index.qmd
+    - "es/*.qmd"
+    - "en/*.qmd"
+  resources:
+    - "recursos/**"
+
+website:
+  title: "Aprendizaje automático para elecciones discreto-continuas"
+  site-url: https://mdc-ml.github.io
+  # El menú y el pie son propios (uno por idioma), no los de Quarto.
+  navbar: false
+  search: false
+
+format:
+  html:
+    toc: false
+    anchor-sections: false

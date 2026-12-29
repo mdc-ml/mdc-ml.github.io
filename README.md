@@ -1,0 +1,29 @@
+# mdc-ml.github.io
+
+Sitio web del proyecto Fondecyt de Iniciación 11260160, *Developing Machine Learning Methods to Analyze Discrete-Continuous Choices*. / Website of the Fondecyt de Iniciación project 11260160.
+
+## Estructura
+
+| Ruta | Contenido |
+|---|---|
+| `index.qmd` | Portada, donde se elige el idioma |
+| `es/`, `en/` | Páginas en español y en inglés |
+| `recursos/` | Imágenes, logos y tipografías |
+| `_quarto.yml` | Configuración del sitio |
+| `.github/` | Publicación en GitHub Pages |
+
+Cada página indica en `equivalente` la misma página en el otro idioma. Si se agrega o se cambia el nombre de una, se debe actualizar la otra.
+
+## Vista local
+
+Requiere [Quarto](https://quarto.org) 1.11.10.
+
+```bash
+quarto preview
+```
+
+## Créditos
+
+- Foto `foto-supermercado.jpg`: J. Triepke, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Produce_section_-_vegetables_(25785723674).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada.
+- Tipografías Source Sans 3 y Source Serif 4: Adobe, licencia SIL Open Font License 1.1 (textos en `recursos/tipografias/`).
+- Los logos pertenecen a sus instituciones.
