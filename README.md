@@ -27,7 +27,7 @@ quarto preview
 ## Licencias
 
 - **Código** (configuración, plantilla, filtro, estilos y flujo de publicación): MIT, en `LICENSE`.
-- **Textos y gráficos propios** (`barras.svg`, `franja.svg`, `icono.svg` e `icono-180.png`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), en `LICENSE-CC-BY-4.0.txt`. Autor: José Ignacio Hernández.
+- **Textos y gráficos propios** (`barras.svg`, `franja.svg`, `icono.svg`, `icono-180.png` y `equipo/sin-foto.svg`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), en `LICENSE-CC-BY-4.0.txt`. Autor: José Ignacio Hernández.
 - Las fotos, las tipografías y los logos no están incluidos en estas licencias (ver Créditos).
 
 ## Créditos

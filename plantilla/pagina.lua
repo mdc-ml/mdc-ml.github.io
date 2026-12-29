@@ -44,6 +44,7 @@ end
 -- Cada h2 queda con su contenido en una sección: título a la izquierda y
 -- contenido a la derecha. Lo que va antes del primer h2 es la apertura. Si el h2
 -- indica una `foto` (de recursos/equipo) y su `alt`, va debajo del título.
+-- Sin `alt` queda como imagen decorativa (la silueta de quien no tiene foto).
 local function armar_secciones(bloques)
   local salida, contenido = pandoc.Blocks({}), pandoc.Blocks({})
   local titulo
@@ -58,7 +59,7 @@ local function armar_secciones(bloques)
       if foto then
         clases:insert("con-foto")
         partes:insert(pandoc.Plain({ pandoc.Image({}, "../recursos/equipo/" .. foto, "",
-          { class = "retrato", alt = alt, width = "440", height = "440" }) }))
+          { class = "retrato", alt = alt or "", width = "440", height = "440" }) }))
       end
       partes:insert(pandoc.Div(contenido, { class = "contenido" }))
       salida:insert(pandoc.Div(
@@ -96,7 +97,18 @@ local function encabezar_filas(tabla)
   return tabla
 end
 
+-- Resumen de la hoja de estilos. Va en su dirección para que, cuando cambia, los
+-- navegadores no usen la copia anterior que tengan guardada.
+local function version_estilos()
+  local ruta = pandoc.path.join({ quarto.project.directory, "estilos", "sitio.css" })
+  local archivo = assert(io.open(ruta, "rb"))
+  local contenido = archivo:read("a")
+  archivo:close()
+  return pandoc.utils.sha1(contenido):sub(1, 8)
+end
+
 function Pandoc(doc)
+  doc.meta["version-estilos"] = version_estilos()
   marcar_menu(doc.meta)
   if doc.meta.equivalente then
     doc.meta.equivalente = pandoc.MetaString(

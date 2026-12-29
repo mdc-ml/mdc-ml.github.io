@@ -9,9 +9,9 @@ descripcion: "Fondecyt de Iniciación Project 11260160"
 
 Assistant Professor at the Department of Auditing and Information Systems, Faculty of Economic and Administrative Sciences, Universidad Católica de la Santísima Concepción. PhD from Delft University of Technology (the Netherlands). His research addresses choice models, economic valuation and machine learning, with applications in the environment, energy and public policy.
 
-[ORCID](https://orcid.org/0000-0003-0490-4042){.tactil} | [Google Scholar](https://scholar.google.nl/citations?user=51N3rY0AAAAJ&hl=en){.tactil}
+[ORCID](https://orcid.org/0000-0003-0490-4042){.tactil} | [Google Scholar](https://scholar.google.nl/citations?user=51N3rY0AAAAJ&hl=en){.tactil} | [johernandez@ucsc.cl](mailto:johernandez@ucsc.cl){.tactil}
 
-## Frank Huancollo Rivera
+## Frank Huancollo Rivera {foto="sin-foto.svg"}
 **Research assistant**
 
 PhD student in Business Administration at Universidad Católica de la Santísima Concepción.
