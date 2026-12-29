@@ -28,10 +28,11 @@ quarto preview
 
 - **Código** (configuración, plantilla, filtro, estilos y flujo de publicación): MIT, en `LICENSE`.
 - **Textos y gráficos propios** (`barras.svg`, `franja.svg`, `icono.svg` e `icono-180.png`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), en `LICENSE-CC-BY-4.0.txt`. Autor: José Ignacio Hernández.
-- La foto, las tipografías y los logos no están incluidos en estas licencias (ver Créditos).
+- Las fotos, las tipografías y los logos no están incluidos en estas licencias (ver Créditos).
 
 ## Créditos
 
+- Fotos del equipo (`recursos/equipo/`): publicadas con permiso de cada persona. No se pueden reutilizar.
 - Foto `foto-supermercado.jpg`: J. Triepke, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Produce_section_-_vegetables_(25785723674).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada.
 - Tipografías Source Sans 3 y Source Serif 4: Adobe, licencia SIL Open Font License 1.1 (textos en `recursos/tipografias/`).
 - Los logos pertenecen a sus instituciones.

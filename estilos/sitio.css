@@ -124,6 +124,12 @@ main:focus { outline: none; }
 .contenido li + li { margin-top: 12px; }
 .dos-columnas { display: grid; grid-template-columns: 1fr 1fr; gap: 28px 64px; }
 
+/* Equipo: la foto va bajo el nombre. Quien no tiene foto mantiene la sección simple. */
+.con-foto { grid-template-rows: auto 1fr; }
+.con-foto > h2 { grid-column: 1; }
+.con-foto > .retrato { grid-column: 1; width: 200px; height: 200px; border-radius: 3px; }
+.con-foto > .contenido { grid-column: 2; grid-row: 1 / span 2; }
+
 /* Botones y enlaces destacados */
 .boton {
   display: inline-block;
@@ -236,6 +242,7 @@ figcaption { padding-top: 8px; font-size: 15px; line-height: 1.45; color: var(--
   .con-js .barra:has(.abrir[aria-expanded="true"]) .menu { display: flex; }
   .dos-columnas, .seccion, .pie-fila { grid-template-columns: minmax(0, 1fr); }
   .interior .seccion { padding-bottom: 44px; }
+  .con-foto > .contenido { grid-column: 1; grid-row: auto; }
   .barras { height: 210px; }
   .portada .barras { height: 130px; }
   table { font-size: 16px; }

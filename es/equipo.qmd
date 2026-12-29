@@ -4,7 +4,7 @@ equivalente: ../en/team.qmd
 descripcion: "Proyecto Fondecyt de Iniciación 11260160"
 ---
 
-## José Ignacio Hernández
+## José Ignacio Hernández {foto="jose-ignacio.jpg" alt="Foto de José Ignacio Hernández"}
 **Investigador responsable**
 
 Profesor Asistente del Departamento de Auditoría y Sistemas de Información, Facultad de Ciencias Económicas y Administrativas, Universidad Católica de la Santísima Concepción. Doctor por la Universidad Técnica de Delft (Países Bajos). Su investigación aborda los modelos de elección, la valoración económica y el aprendizaje automático, con aplicaciones en medio ambiente, energía y políticas públicas.
@@ -16,12 +16,12 @@ Profesor Asistente del Departamento de Auditoría y Sistemas de Información, Fa
 
 Estudiante del Doctorado en Administración de la Universidad Católica de la Santísima Concepción.
 
-## Natalya Troncoso
+## Natalya Troncoso {foto="natalya.jpg" alt="Foto de Natalya Troncoso"}
 **Ayudante de investigación**
 
 Ingeniera en Información y Control de Gestión, Universidad Católica de la Santísima Concepción.
 
-## Camila Flores
+## Camila Flores {foto="camila.jpg" alt="Foto de Camila Flores"}
 **Personal de apoyo financiero**
 
 ## Contacto

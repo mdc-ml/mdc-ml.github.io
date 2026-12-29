@@ -42,7 +42,8 @@ local function agregar_direcciones(meta)
 end
 
 -- Cada h2 queda con su contenido en una sección: título a la izquierda y
--- contenido a la derecha. Lo que va antes del primer h2 es la apertura.
+-- contenido a la derecha. Lo que va antes del primer h2 es la apertura. Si el h2
+-- indica una `foto` (de recursos/equipo) y su `alt`, va debajo del título.
 local function armar_secciones(bloques)
   local salida, contenido = pandoc.Blocks({}), pandoc.Blocks({})
   local titulo
@@ -51,8 +52,17 @@ local function armar_secciones(bloques)
       local clases = pandoc.List({ "seccion" })
       clases:extend(titulo.classes)
       titulo.classes = {}
+      local foto, alt = titulo.attributes.foto, titulo.attributes.alt
+      titulo.attributes.foto, titulo.attributes.alt = nil, nil
+      local partes = pandoc.Blocks({ titulo })
+      if foto then
+        clases:insert("con-foto")
+        partes:insert(pandoc.Plain({ pandoc.Image({}, "../recursos/equipo/" .. foto, "",
+          { class = "retrato", alt = alt, width = "440", height = "440" }) }))
+      end
+      partes:insert(pandoc.Div(contenido, { class = "contenido" }))
       salida:insert(pandoc.Div(
-        { titulo, pandoc.Div(contenido, { class = "contenido" }) },
+        partes,
         pandoc.Attr("", clases)))
     elseif #contenido > 0 then
       salida:insert(pandoc.Div(contenido, { class = "apertura" }))

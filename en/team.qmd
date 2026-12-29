@@ -4,7 +4,7 @@ equivalente: ../es/equipo.qmd
 descripcion: "Fondecyt de Iniciación Project 11260160"
 ---
 
-## José Ignacio Hernández
+## José Ignacio Hernández {foto="jose-ignacio.jpg" alt="Photo of José Ignacio Hernández"}
 **Principal investigator**
 
 Assistant Professor at the Department of Auditing and Information Systems, Faculty of Economic and Administrative Sciences, Universidad Católica de la Santísima Concepción. PhD from Delft University of Technology (the Netherlands). His research addresses choice models, economic valuation and machine learning, with applications in the environment, energy and public policy.
@@ -16,12 +16,12 @@ Assistant Professor at the Department of Auditing and Information Systems, Facul
 
 PhD student in Business Administration at Universidad Católica de la Santísima Concepción.
 
-## Natalya Troncoso
+## Natalya Troncoso {foto="natalya.jpg" alt="Photo of Natalya Troncoso"}
 **Research assistant**
 
 Engineer in Information and Management Control, Universidad Católica de la Santísima Concepción.
 
-## Camila Flores
+## Camila Flores {foto="camila.jpg" alt="Photo of Camila Flores"}
 **Financial support staff**
 
 ## Contact
