@@ -2,3 +2,53 @@
 title: "Proyecto"
 equivalente: ../en/project.qmd
 ---
+
+## Qué estudiamos
+
+Muchas decisiones cotidianas combinan dos preguntas: qué elegir y cuánto de cada cosa. Un hogar, por ejemplo, puede calefaccionarse con electricidad, gas o leña, usar más de una fuente y gastar un monto distinto en cada una. Estas decisiones se conocen como elecciones discreto-continuas múltiples (MDC, por su sigla en inglés).
+
+Entender estas elecciones permite responder preguntas de interés público. Por ejemplo, cómo cambia el consumo de un hogar cuando sube el precio de un alimento, o cuánto valoran las personas el acceso a un lugar de recreación.
+
+![Foto: J. Triepke, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Produce_section_-_vegetables_(25785723674).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/deed.es), recortada.](../recursos/foto-supermercado.jpg){fig-alt="Sección de verduras de un supermercado, con cajas llenas, otras a medio llenar y otras casi vacías."}
+
+## Cuál es el problema
+
+Los modelos que se usan para estudiar estas elecciones (los llamados modelos de Kuhn-Tucker) se basan en la teoría del consumidor. Gracias a ello, sus predicciones respetan el presupuesto y permiten medir el bienestar de las personas. Sin embargo, dependen de supuestos que fija el investigador, tales como la forma en que las características de un hogar influyen en sus preferencias. Si esos supuestos son incorrectos, las conclusiones también pueden serlo.
+
+El aprendizaje automático ofrece la alternativa opuesta: identifica patrones directamente en los datos, con menos supuestos. Por el contrario, sus métodos habituales no consideran el presupuesto ni la teoría económica, y sus resultados son más difíciles de interpretar.
+
+## Qué buscamos
+
+El objetivo general es investigar en qué medida se pueden desarrollar métodos de aprendizaje automático para analizar elecciones MDC, y en qué medida estos métodos superan a los modelos econométricos convencionales. Para ello, el proyecto tiene tres objetivos específicos:
+
+1. Desarrollar un modelo de aprendizaje automático para datos MDC, que considere sus principales características: la existencia de un presupuesto y de opciones que no se eligen.
+2. Investigar en qué medida los métodos de aprendizaje automático interpretable se pueden usar con datos MDC, y qué permiten aprender sobre el comportamiento de las personas.
+3. Desarrollar un enfoque sistemático para evaluar estos modelos, con los modelos de Kuhn-Tucker como referencia.
+
+## Cómo lo hacemos
+
+El proyecto se organiza en tres etapas, una por año:
+
+| Etapa | Período | Qué se hace |
+|---|---|---|
+| 1. Modelo | Abril de 2026 a marzo de 2027 | Desarrollo de un modelo de aprendizaje automático para datos MDC, y su comparación con modelos convencionales en datos simulados y observados |
+| 2. Interpretación | Abril de 2027 a marzo de 2028 | Uso de métodos que explican qué aprendió el modelo, y comparación con lo que muestran los modelos convencionales |
+| 3. Evaluación | Abril de 2028 a marzo de 2029 | Marco de evaluación sistemática de ambos tipos de modelos, y agenda de investigación futura |
+
+: {tbl-colwidths="[31,24,45]"}
+
+El principal resultado de la primera etapa es la DCC-NN (ver [Publicaciones y presentaciones](publicaciones.qmd)).
+
+## Ficha del proyecto
+
+| | |
+|---|---|
+| Título oficial | [*Developing Machine Learning Methods to Analyze Discrete-Continuous Choices*]{lang="en"} |
+| Concurso | Fondecyt de Iniciación en Investigación 2026 |
+| Folio | 11260160 |
+| Investigador responsable | José Ignacio Hernández Hernández |
+| Institución patrocinante | Universidad Católica de la Santísima Concepción |
+| Período | 1 de abril de 2026 a 31 de marzo de 2029 |
+| Financiamiento | Agencia Nacional de Investigación y Desarrollo (ANID) |
+
+: {tbl-colwidths="[36,64]"}

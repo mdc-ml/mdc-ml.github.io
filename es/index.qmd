@@ -1,4 +1,32 @@
 ---
-title: "Inicio"
+title: "¿Cómo repartimos un recurso escaso entre muchos usos?"
+titulo-pestana: Inicio
 equivalente: ../en/index.qmd
+inicio: true
 ---
+
+![](../recursos/barras.svg){.barras fig-alt="Cinco barras del mismo largo, cada una dividida de forma distinta entre varios usos. En todas falta algún uso."}
+
+::::: {.dos-columnas}
+:::: {.columna}
+Un hogar decide qué alimentos compra y cuánto gasta en cada uno. Una persona decide qué actividades realiza en el día y cuántas horas les dedica. En ambos casos se eligen varias opciones a la vez, se descartan otras y el total no puede superar un límite (el ingreso del mes o las 24 horas del día).
+::::
+
+:::: {.columna}
+Este proyecto desarrolla métodos de aprendizaje automático ([*machine learning*]{lang="en"}) para estudiar este tipo de decisiones. La economía ya cuenta con modelos para analizarlas, pero estos exigen que el investigador defina de antemano cómo se forman las preferencias. Nuestro objetivo es que los datos ayuden a definirlas, manteniendo las reglas de la teoría económica.
+
+[Conoce el proyecto](proyecto.qmd){.boton}
+::::
+:::::
+
+## Primer resultado
+
+La DCC-NN ([*Discrete-Continuous Choice Neural Network*]{lang="en"}) es un modelo que incorpora una red neuronal a un modelo económico de demanda. El artículo que la presenta está disponible como preprint en arXiv.
+
+[Ver el preprint](publicaciones.qmd){.enlace}
+
+## Seminario, 17 de marzo de 2027 {.franja-seminario}
+
+El proyecto organiza un seminario en Concepción, con cuatro expositores invitados y una presentación de los resultados del primer año.
+
+[Ver el seminario](seminario-2027.qmd){.boton}

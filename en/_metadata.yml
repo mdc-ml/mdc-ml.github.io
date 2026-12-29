@@ -1,1 +1,16 @@
 lang: en
+
+# Textos comunes a todas las páginas en inglés.
+sitio:
+  titulo: Machine Learning for Discrete-Continuous Choices
+  nombre: Discrete-Continuous Choices
+  menu-etiqueta: Main
+  menu-abrir: Open menu
+  menu:
+    - {texto: Home, pagina: index.html}
+    - {texto: Project, pagina: project.html}
+    - {texto: Team, pagina: team.html}
+    - {texto: Publications and talks, pagina: publications.html}
+    - {texto: Activities, pagina: activities.html}
+  otro: {texto: Español, lang: es}
+  pie: "Funded by the [Agencia Nacional de Investigación y Desarrollo]{lang=es}, ANID/FONDECYT/Iniciación 11260160. Host institution: [Universidad Católica de la Santísima Concepción]{lang=es}. Contact: [johernandez@ucsc.cl](mailto:johernandez@ucsc.cl)"

@@ -7,7 +7,9 @@ Sitio web del proyecto Fondecyt de Iniciación 11260160, *Developing Machine Lea
 | Ruta | Contenido |
 |---|---|
 | `index.qmd` | Portada, donde se elige el idioma |
-| `es/`, `en/` | Páginas en español y en inglés |
+| `es/`, `en/` | Páginas en español y en inglés. El menú y el pie de cada idioma están en su `_metadata.yml` |
+| `estilos/` | Diseño: colores, tipografías y medidas |
+| `plantilla/` | Estructura común de las páginas |
 | `recursos/` | Imágenes, logos y tipografías |
 | `_quarto.yml` | Configuración del sitio |
 | `.github/` | Publicación en GitHub Pages |

@@ -9,13 +9,22 @@ project:
     - "recursos/**"
 
 website:
-  title: "Aprendizaje automático para elecciones discreto-continuas"
   site-url: https://mdc-ml.github.io
   # El menú y el pie son propios (uno por idioma), no los de Quarto.
   navbar: false
   search: false
 
+filters:
+  # Al final, porque Quarto rehace las tablas con anchos definidos.
+  - path: plantilla/pagina.lua
+    at: post-quarto
+
 format:
   html:
+    # Sin el tema de Quarto: el diseño está en estilos/ y plantilla/.
+    theme: none
+    minimal: true
+    template: plantilla/pagina.html
+    css: estilos/sitio.css
     toc: false
     anchor-sections: false

@@ -1,1 +1,16 @@
 lang: es
+
+# Textos comunes a todas las páginas en español.
+sitio:
+  titulo: Aprendizaje automático para elecciones discreto-continuas
+  nombre: Elecciones discreto-continuas
+  menu-etiqueta: Principal
+  menu-abrir: Abrir menú
+  menu:
+    - {texto: Inicio, pagina: index.html}
+    - {texto: Proyecto, pagina: proyecto.html}
+    - {texto: Equipo, pagina: equipo.html}
+    - {texto: Publicaciones y presentaciones, pagina: publicaciones.html}
+    - {texto: Actividades, pagina: actividades.html}
+  otro: {texto: English, lang: en}
+  pie: "Financiado por la Agencia Nacional de Investigación y Desarrollo, ANID/FONDECYT/Iniciación 11260160. Institución patrocinante: Universidad Católica de la Santísima Concepción. Contacto: [johernandez@ucsc.cl](mailto:johernandez@ucsc.cl)"

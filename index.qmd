@@ -1,4 +1,30 @@
 ---
-title: "Aprendizaje automático para elecciones discreto-continuas"
+pagetitle: "Aprendizaje automático para elecciones discreto-continuas | Machine Learning for Discrete-Continuous Choices"
 lang: es
+portada: true
+pie:
+  - lang: es
+    texto: "Financiado por la Agencia Nacional de Investigación y Desarrollo, ANID/FONDECYT/Iniciación 11260160 | Universidad Católica de la Santísima Concepción"
+  - lang: en
+    texto: "Funded by the Agencia Nacional de Investigación y Desarrollo, ANID/FONDECYT/Iniciación 11260160 | Universidad Católica de la Santísima Concepción"
 ---
+
+![](recursos/barras.svg){.barras fig-alt="Cinco barras del mismo largo, cada una dividida de forma distinta entre varios usos. En todas falta algún uso."}
+
+::::: {.dos-columnas}
+:::: {.columna}
+# Aprendizaje automático para elecciones discreto-continuas
+
+Proyecto Fondecyt de Iniciación 11260160
+
+[Español](es/index.qmd){.boton}
+::::
+
+:::: {.columna lang="en"}
+## Machine Learning for Discrete-Continuous Choices
+
+Fondecyt de Iniciación Project 11260160
+
+[English](en/index.qmd){.boton}
+::::
+:::::

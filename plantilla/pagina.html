@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="$lang$">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>$if(portada)$$pagetitle$$else$$if(titulo-pestana)$$titulo-pestana$$else$$title$$endif$ | $sitio.titulo$$endif$</title>
+$for(header-includes)$
+$header-includes$
+$endfor$
+$for(css)$
+<link rel="stylesheet" href="$css$">
+$endfor$
+</head>
+<body class="$if(portada)$portada$elseif(inicio)$inicio$else$interior$endif$">
+$for(include-before)$
+$include-before$
+$endfor$
+$if(portada)$
+<main>
+$body$
+</main>
+$else$
+<header class="barra">
+<a class="nombre" href="index.html">$sitio.nombre$</a>
+<nav id="menu" class="menu" aria-label="$sitio.menu-etiqueta$">
+$for(sitio.menu)$
+<a href="$it.pagina$"$if(it.actual)$ aria-current="$it.actual$"$endif$>$it.texto$</a>
+$endfor$
+</nav>
+<a class="idioma" href="$equivalente$" lang="$sitio.otro.lang$" hreflang="$sitio.otro.lang$">$sitio.otro.texto$</a>
+<button class="abrir" type="button" aria-label="$sitio.menu-abrir$" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
+</header>
+<script>
+(function () {
+  var boton = document.querySelector(".abrir");
+  document.body.classList.add("con-js");
+  boton.addEventListener("click", function () {
+    boton.setAttribute("aria-expanded", boton.getAttribute("aria-expanded") !== "true");
+  });
+})();
+</script>
+<main>
+<header id="title-block-header" class="quarto-title-block titulo">
+<h1 class="title">$title$</h1>
+$if(inicio)$$else$
+<div class="franja" aria-hidden="true"></div>
+$endif$
+</header>
+$body$
+</main>
+$endif$
+<footer class="pie">
+<div class="pie-fila">
+<div class="pie-texto">
+$if(portada)$
+$for(pie)$
+<p lang="$it.lang$">$it.texto$</p>
+$endfor$
+$else$
+<p>$sitio.pie$</p>
+$endif$
+</div>
+<div class="logos">
+<img src="$if(portada)$$else$../$endif$recursos/logo-ucsc.png" lang="es" alt="Universidad Católica de la Santísima Concepción" width="240" height="74">
+<img src="$if(portada)$$else$../$endif$recursos/logo-minciencia-anid-2026.svg" lang="es" alt="Ministerio de Ciencia, Tecnología, Conocimiento e Innovación. ANID, Agencia Nacional de Investigación y Desarrollo. Gobierno de Chile" width="224" height="120">
+</div>
+</div>
+</footer>
+$for(include-after)$
+$include-after$
+$endfor$
+</body>
+</html>
