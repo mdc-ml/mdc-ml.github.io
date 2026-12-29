@@ -7,6 +7,7 @@ pie:
     texto: "Financiado por la Agencia Nacional de Investigación y Desarrollo, ANID/FONDECYT/Iniciación 11260160 | Universidad Católica de la Santísima Concepción"
   - lang: en
     texto: "Funded by the Agencia Nacional de Investigación y Desarrollo, ANID/FONDECYT/Iniciación 11260160 | Universidad Católica de la Santísima Concepción"
+descripcion: "Proyecto Fondecyt de Iniciación 11260160 / Fondecyt de Iniciación Project 11260160"
 ---
 
 ![](recursos/barras.svg){.barras fig-alt="Cinco barras del mismo largo, cada una dividida de forma distinta entre varios usos. En todas falta algún uso."}

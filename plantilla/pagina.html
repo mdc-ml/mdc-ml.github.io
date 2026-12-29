@@ -4,6 +4,21 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>$if(portada)$$pagetitle$$else$$if(titulo-pestana)$$titulo-pestana$$else$$title$$endif$ | $sitio.titulo$$endif$</title>
+$if(descripcion)$
+<meta name="description" content="$descripcion$">
+$endif$
+<link rel="canonical" href="$direccion$">
+$for(alternativas)$
+<link rel="alternate" hreflang="$it.lang$" href="$it.url$">
+$endfor$
+<meta property="og:type" content="website">
+<meta property="og:title" content="$if(portada)$$pagetitle$$else$$title$$endif$">
+$if(descripcion)$
+<meta property="og:description" content="$descripcion$">
+$endif$
+<meta property="og:url" content="$direccion$">
+<link rel="icon" type="image/svg+xml" href="$if(portada)$$else$../$endif$recursos/icono.svg">
+<link rel="apple-touch-icon" href="$if(portada)$$else$../$endif$recursos/icono-180.png">
 $for(header-includes)$
 $header-includes$
 $endfor$
@@ -20,15 +35,16 @@ $if(portada)$
 $body$
 </main>
 $else$
+<a class="saltar" href="#contenido-principal">$sitio.saltar$</a>
 <header class="barra">
 <a class="nombre" href="index.html">$sitio.nombre$</a>
+<button class="abrir" type="button" aria-label="$sitio.menu-abrir$" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
 <nav id="menu" class="menu" aria-label="$sitio.menu-etiqueta$">
 $for(sitio.menu)$
 <a href="$it.pagina$"$if(it.actual)$ aria-current="$it.actual$"$endif$>$it.texto$</a>
 $endfor$
 </nav>
 <a class="idioma" href="$equivalente$" lang="$sitio.otro.lang$" hreflang="$sitio.otro.lang$">$sitio.otro.texto$</a>
-<button class="abrir" type="button" aria-label="$sitio.menu-abrir$" aria-controls="menu" aria-expanded="false"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"></path></svg></button>
 </header>
 <script>
 (function () {
@@ -37,9 +53,15 @@ $endfor$
   boton.addEventListener("click", function () {
     boton.setAttribute("aria-expanded", boton.getAttribute("aria-expanded") !== "true");
   });
+  document.addEventListener("keydown", function (evento) {
+    if (evento.key === "Escape" && boton.getAttribute("aria-expanded") === "true") {
+      boton.setAttribute("aria-expanded", "false");
+      boton.focus();
+    }
+  });
 })();
 </script>
-<main>
+<main id="contenido-principal" tabindex="-1">
 <header id="title-block-header" class="quarto-title-block titulo">
 <h1 class="title">$title$</h1>
 $if(inicio)$$else$

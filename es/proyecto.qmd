@@ -1,6 +1,7 @@
 ---
 title: "Proyecto"
 equivalente: ../en/project.qmd
+descripcion: "Muchas decisiones cotidianas combinan dos preguntas: qué elegir y cuánto de cada cosa."
 ---
 
 ## Qué estudiamos

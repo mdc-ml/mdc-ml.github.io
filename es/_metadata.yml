@@ -4,6 +4,7 @@ lang: es
 sitio:
   titulo: Aprendizaje automático para elecciones discreto-continuas
   nombre: Elecciones discreto-continuas
+  saltar: Saltar al contenido
   menu-etiqueta: Principal
   menu-abrir: Abrir menú
   menu:

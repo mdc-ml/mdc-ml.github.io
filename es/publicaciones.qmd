@@ -1,6 +1,7 @@
 ---
 title: "Publicaciones y presentaciones"
 equivalente: ../en/publications.qmd
+descripcion: "La DCC-NN (Discrete-Continuous Choice Neural Network) es un modelo que incorpora una red neuronal a un modelo económico de demanda. El artículo que la presenta está disponible como preprint en arXiv."
 ---
 
 ## Preprint
@@ -13,7 +14,7 @@ José Ignacio Hernández (2026). arXiv:2612.29377.
 
 **Resumen.** Los modelos de demanda de Kuhn-Tucker, tales como el modelo MDCEV ([*multiple discrete-continuous extreme value*]{lang="en"}), exigen que el analista fije de antemano la utilidad base de cada bien. Si esta se especifica mal, el error se traslada a la demanda predicha, las elasticidades y las medidas de bienestar. Este artículo propone la DCC-NN, que agrega a la utilidad base del MDCEV una red neuronal compartida entre los bienes. El modelo mantiene la verosimilitud, el término de error y la restricción presupuestaria del MDCEV, y lo contiene como caso particular.
 
-La DCC-NN se compara con el MDCEV en ocho bases de datos sintéticas y en tres bases observadas (uso del tiempo en el Reino Unido, recreación en Canadá y gasto en alimentos en Chile), cada una con una base gemela de elecciones simuladas. Donde solo la utilidad base del MDCEV está mal especificada, la DCC-NN recupera entre 77% y 91% de la log-verosimilitud que el MDCEV pierde frente al modelo verdadero. Donde el MDCEV está bien especificado, el procedimiento no selecciona ninguna red. En los datos observados, la DCC-NN ajusta mejor en uso del tiempo y en gasto en alimentos, y no se distingue del MDCEV en recreación. Donde los precios varían, ambos modelos entregan casi las mismas medidas de bienestar y elasticidades. Estos resultados suponen utilidad aditivamente separable y errores Gumbel independientes e idénticamente distribuidos.
+La DCC-NN se compara con el MDCEV en ocho bases de datos sintéticas y en tres bases observadas (uso del tiempo en el Reino Unido, recreación en Canadá y gasto en alimentos en Chile), cada una de estas últimas con una base gemela de elecciones simuladas. Donde solo la utilidad base del MDCEV está mal especificada, la DCC-NN recupera entre 77% y 91% de la log-verosimilitud que el MDCEV pierde frente al modelo verdadero. Donde el MDCEV está bien especificado, el procedimiento no selecciona ninguna red. En los datos observados, la DCC-NN ajusta mejor en uso del tiempo y en gasto en alimentos, y no se distingue del MDCEV en recreación. Donde los precios varían, ambos modelos entregan casi las mismas medidas de bienestar y elasticidades. Estos resultados suponen utilidad aditivamente separable y errores Gumbel independientes e idénticamente distribuidos.
 
 ### Cómo citar
 

@@ -1,6 +1,7 @@
 ---
 title: "Team"
 equivalente: ../es/equipo.qmd
+descripcion: "Fondecyt de Iniciación Project 11260160"
 ---
 
 ## José Ignacio Hernández
@@ -8,7 +9,7 @@ equivalente: ../es/equipo.qmd
 
 Assistant Professor at the Department of Auditing and Information Systems, Faculty of Economic and Administrative Sciences, Universidad Católica de la Santísima Concepción. PhD from Delft University of Technology (the Netherlands). His research addresses choice models, economic valuation and machine learning, with applications in the environment, energy and public policy.
 
-[ORCID](https://orcid.org/0000-0003-0490-4042) | [Google Scholar](https://scholar.google.nl/citations?user=51N3rY0AAAAJ&hl=en)
+[ORCID](https://orcid.org/0000-0003-0490-4042){.tactil} | [Google Scholar](https://scholar.google.nl/citations?user=51N3rY0AAAAJ&hl=en){.tactil}
 
 ## Frank Huancollo Rivera
 **Research assistant**
@@ -19,6 +20,9 @@ PhD student in Business Administration at Universidad Católica de la Santísima
 **Research assistant**
 
 Engineer in Information and Management Control, Universidad Católica de la Santísima Concepción.
+
+## Camila Flores
+**Financial support staff**
 
 ## Contact
 

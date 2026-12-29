@@ -4,6 +4,7 @@ lang: en
 sitio:
   titulo: Machine Learning for Discrete-Continuous Choices
   nombre: Discrete-Continuous Choices
+  saltar: Skip to content
   menu-etiqueta: Main
   menu-abrir: Open menu
   menu:

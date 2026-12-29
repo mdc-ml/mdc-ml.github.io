@@ -18,6 +18,29 @@ local function marcar_menu(meta)
   end
 end
 
+-- Direcciones completas de la página y de sus versiones en cada idioma, para los
+-- buscadores. La portada es la opción por defecto de Inicio y Home.
+local function agregar_direcciones(meta)
+  local base = texto(meta["url-sitio"]) .. "/"
+  local archivo = pandoc.path.filename(quarto.doc.input_file):gsub("%.qmd$", ".html")
+  local lista = {}
+  local function agregar(lang, ruta)
+    lista[#lista + 1] = { lang = lang, url = base .. ruta }
+  end
+  if meta.portada then
+    meta.direccion = base
+    agregar("es", "es/index.html")
+    agregar("en", "en/index.html")
+  else
+    local ruta = texto(meta.lang) .. "/" .. archivo
+    meta.direccion = base .. ruta
+    agregar(texto(meta.lang), ruta)
+    agregar(texto(meta.sitio.otro.lang), (texto(meta.equivalente):gsub("^%.%./", "")))
+  end
+  if meta.portada or meta.inicio then agregar("x-default", "") end
+  meta.alternativas = lista
+end
+
 -- Cada h2 queda con su contenido en una sección: título a la izquierda y
 -- contenido a la derecha. Lo que va antes del primer h2 es la apertura.
 local function armar_secciones(bloques)
@@ -69,6 +92,7 @@ function Pandoc(doc)
     doc.meta.equivalente = pandoc.MetaString(
       (texto(doc.meta.equivalente):gsub("%.qmd$", ".html")))
   end
+  agregar_direcciones(doc.meta)
   if doc.meta.portada then
     -- Quarto mueve el h1 si no está en un encabezado con esta clase.
     doc.blocks = doc.blocks:walk({

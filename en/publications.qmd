@@ -1,6 +1,7 @@
 ---
 title: "Publications and talks"
 equivalente: ../es/publicaciones.qmd
+descripcion: "The DCC-NN (Discrete-Continuous Choice Neural Network) is a model that incorporates a neural network into an economic model of demand. The paper that presents it is available as a preprint on arXiv."
 ---
 
 ## Preprint

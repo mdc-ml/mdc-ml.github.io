@@ -2,6 +2,7 @@
 title: "¿Cómo elegimos? Métodos para estudiar las decisiones de las personas"
 seccion: actividades.qmd
 equivalente: ../en/seminar-2027.qmd
+descripcion: "Miércoles 17 de marzo de 2027, 9:00 a 13:00, Concepción. Las charlas están dirigidas a un público amplio, por lo que no se requieren conocimientos previos de los métodos."
 ---
 
 Seminario del proyecto Fondecyt de Iniciación 11260160

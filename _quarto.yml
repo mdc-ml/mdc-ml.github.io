@@ -9,10 +9,13 @@ project:
     - "recursos/**"
 
 website:
-  site-url: https://mdc-ml.github.io
+  site-url: &url https://mdc-ml.github.io
   # El menú y el pie son propios (uno por idioma), no los de Quarto.
   navbar: false
   search: false
+
+# Dirección del sitio, para plantilla/pagina.html. Se cambia solo en site-url.
+url-sitio: *url
 
 filters:
   # Al final, porque Quarto rehace las tablas con anchos definidos.

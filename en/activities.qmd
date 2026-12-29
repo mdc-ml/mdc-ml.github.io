@@ -1,6 +1,7 @@
 ---
 title: "Activities"
 equivalente: ../es/actividades.qmd
+descripcion: "Project seminar. Wednesday 17 March 2027, 9:00 to 13:00, Concepción, Chile."
 ---
 
 ## Next activity

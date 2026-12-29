@@ -3,6 +3,7 @@ title: "¿Cómo repartimos un recurso escaso entre muchos usos?"
 titulo-pestana: Inicio
 equivalente: ../en/index.qmd
 inicio: true
+descripcion: "Un hogar decide qué alimentos compra y cuánto gasta en cada uno. Una persona decide qué actividades realiza en el día y cuántas horas les dedica."
 ---
 
 ![](../recursos/barras.svg){.barras fig-alt="Cinco barras del mismo largo, cada una dividida de forma distinta entre varios usos. En todas falta algún uso."}

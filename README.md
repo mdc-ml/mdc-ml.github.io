@@ -24,6 +24,12 @@ Requiere [Quarto](https://quarto.org) 1.11.10.
 quarto preview
 ```
 
+## Licencias
+
+- **Código** (configuración, plantilla, filtro, estilos y flujo de publicación): MIT, en `LICENSE`.
+- **Textos y gráficos propios** (`barras.svg`, `franja.svg`, `icono.svg` e `icono-180.png`): [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), en `LICENSE-CC-BY-4.0.txt`. Autor: José Ignacio Hernández.
+- La foto, las tipografías y los logos no están incluidos en estas licencias (ver Créditos).
+
 ## Créditos
 
 - Foto `foto-supermercado.jpg`: J. Triepke, [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:Produce_section_-_vegetables_(25785723674).jpg), [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/), recortada.

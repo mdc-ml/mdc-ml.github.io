@@ -2,6 +2,7 @@
 title: "How do we choose? Methods to study people's decisions"
 seccion: activities.qmd
 equivalente: ../es/seminario-2027.qmd
+descripcion: "Wednesday 17 March 2027, 9:00 to 13:00, Concepción, Chile. The talks are aimed at a broad audience, so that no previous knowledge of the methods is required."
 ---
 
 Seminar of the Fondecyt de Iniciación project 11260160

@@ -3,6 +3,7 @@ title: "How do we allocate a scarce resource across many uses?"
 titulo-pestana: Home
 inicio: true
 equivalente: ../es/index.qmd
+descripcion: "A household decides which foods to buy and how much to spend on each of them. A person decides which activities to do during the day and how many hours to spend on each."
 ---
 
 ![](../recursos/barras.svg){.barras fig-alt="Five bars of the same length, each divided differently among several uses. In all of them at least one use is missing."}
