@@ -24,6 +24,10 @@ Requiere [Quarto](https://quarto.org) 1.11.10.
 quarto preview
 ```
 
+## Actualización
+
+Los pasos para cada tipo de cambio están en [GUIA.md](GUIA.md).
+
 ## Licencias
 
 - **Código** (configuración, plantilla, filtro, estilos y flujo de publicación): MIT, en `LICENSE`.
