@@ -8,7 +8,7 @@ equivalente: ../en/team.qmd
 
 Profesor Asistente del Departamento de Auditoría y Sistemas de Información, Facultad de Ciencias Económicas y Administrativas, Universidad Católica de la Santísima Concepción. Doctor por la Universidad Técnica de Delft (Países Bajos). Su investigación aborda los modelos de elección, la valoración económica y el aprendizaje automático, con aplicaciones en medio ambiente, energía y políticas públicas.
 
-[ORCID](https://orcid.org/0000-0003-0490-4042)
+[ORCID](https://orcid.org/0000-0003-0490-4042) | [Google Scholar](https://scholar.google.nl/citations?user=51N3rY0AAAAJ&hl=es)
 
 ## Frank Huancollo Rivera
 **Ayudante de investigación**
