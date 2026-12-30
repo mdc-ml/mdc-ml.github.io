@@ -3,6 +3,10 @@ title: "¿Cómo repartimos un recurso escaso entre muchos usos?"
 titulo-pestana: Inicio
 equivalente: ../en/index.qmd
 inicio: true
+aviso: |
+  **Seminario, 17 de marzo de 2027, Concepción.** Entrada gratuita, con inscripción previa.
+
+  [Inscribirse](https://docs.google.com/forms/d/e/1FAIpQLSd9Z9nGzsRCf3VSWcqglPUD1qiNQ4AOJ3qfsCBF-4mhMBcP3w/viewform){.boton} [Ver el programa](seminario-2027.qmd){.enlace}
 descripcion: "Un hogar decide qué alimentos compra y cuánto gasta en cada uno. Una persona decide qué actividades realiza en el día y cuántas horas les dedica."
 ---
 
@@ -25,9 +29,3 @@ Este proyecto desarrolla métodos de aprendizaje automático ([*machine learning
 La DCC-NN ([*Discrete-Continuous Choice Neural Network*]{lang="en"}) es un modelo que incorpora una red neuronal a un modelo económico de demanda. El artículo que la presenta está disponible como preprint en arXiv.
 
 [Ver el preprint](publicaciones.qmd){.enlace}
-
-## Seminario, 17 de marzo de 2027 {.franja-seminario}
-
-El proyecto organiza un seminario en Concepción, con cuatro expositores invitados y una presentación de los resultados del primer año.
-
-[Ver el seminario](seminario-2027.qmd){.boton}

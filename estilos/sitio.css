@@ -91,6 +91,23 @@ main:focus { outline: none; }
   cursor: pointer;
 }
 
+/* Aviso bajo la barra (`aviso` en el encabezado de la página) */
+.aviso {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px 32px;
+  padding: 14px var(--lados);
+  background: var(--amarillo);
+}
+.aviso p { max-width: none; }
+.aviso p:last-child { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 24px; }
+.aviso .boton { background: var(--tinta); }
+.aviso .boton:hover { background: var(--cobalto); }
+.aviso .enlace { color: var(--tinta); }
+.aviso :focus-visible { outline-color: var(--tinta); }
+
 /* Título de página */
 .titulo { padding: 44px var(--lados) 0; }
 .inicio h1 { max-width: 19ch; }
@@ -157,16 +174,6 @@ p:has(> .barras) { max-width: none; line-height: 0; }
 .inicio .columna { gap: 26px; }
 .inicio .seccion { padding-bottom: 72px; }
 .inicio .contenido { gap: 20px; }
-.inicio .seccion.franja-seminario {
-  margin: 0;
-  padding: 52px var(--lados) 56px;
-  border-top: 0;
-  background: var(--amarillo);
-}
-.franja-seminario .contenido { gap: 24px; }
-.franja-seminario .boton { background: var(--tinta); }
-.franja-seminario .boton:hover { background: var(--cobalto); }
-.franja-seminario :focus-visible { outline-color: var(--tinta); }
 
 /* Tablas */
 table { width: 100%; margin: 0; border-collapse: separate; border-spacing: 0; font-size: 17px; line-height: 1.45; }
@@ -201,7 +208,7 @@ figcaption { padding-top: 8px; font-size: 15px; line-height: 1.45; color: var(--
   gap: 28px 64px;
   padding-top: 44px;
 }
-.interior .pie-fila { border-top: 2px solid var(--tinta); }
+.inicio .pie-fila, .interior .pie-fila { border-top: 2px solid var(--tinta); }
 .pie-texto { display: flex; flex-direction: column; gap: 12px; }
 .logos { display: flex; flex-wrap: wrap; align-items: center; gap: 32px; }
 

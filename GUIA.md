@@ -35,19 +35,18 @@ En varias páginas, la línea `descripcion` del encabezado repite una fecha o un
 
 Páginas: `es/seminario-2027.qmd` y `en/seminar-2027.qmd`. Su nombre no se cambia, porque es la dirección del afiche.
 
-**Inscripción.** En "Asistencia" / "Attendance", reemplazar la frase que anuncia el enlace por el plazo, el costo y un botón:
+**Inscripción.** El botón "Inscribirse" / "Register" está en dos páginas por idioma: Inicio (en `aviso`, dentro del encabezado, que es la franja amarilla) y Seminario (bajo el lugar). Si cambia el enlace, el costo o el plazo, actualizar todas, y probar el enlace en una ventana privada, para confirmar que el formulario abre sin una cuenta.
 
-```markdown
-[Inscribirse](https://enlace-al-formulario){.boton}
-```
+**Cuando cierre la inscripción** (12 de marzo de 2027, o antes si se llenan los cupos):
 
-Probar el enlace en una ventana privada, para confirmar que el formulario abre sin una cuenta.
+1. En `es/index.qmd` y `en/index.qmd`, borrar de `aviso` el botón y cambiar "Entrada gratuita, con inscripción previa." / "Free admission, with prior registration." por "Inscripciones cerradas." / "Registration is closed."
+2. En las páginas del seminario, borrar el botón y reemplazar el párrafo de la inscripción por esa misma frase.
 
 **Expositores.** Agregar cada uno cuando confirme:
 
 1. En la tabla del programa, reemplazar "Primera charla invitada" por el título y el nombre, como en la fila de tu charla.
 2. Cuando estén todos, borrar "Los expositores se anunciarán en esta página." / "The speakers will be announced on this page."
-3. Si no son cuatro, corregir la tabla y la frase "con cuatro expositores invitados" / "with four invited speakers" en `es/index.qmd` y `en/index.qmd`.
+3. Si no son cuatro, corregir la tabla.
 
 **Si cambia la fecha, la hora o el lugar,** está en tres páginas por idioma: Inicio, Actividades y Seminario, incluidas sus `descripcion`. Para encontrar todas las menciones:
 
@@ -59,7 +58,7 @@ grep -nE "17 de marzo|17 March|9:00|Auditori" es/*.qmd en/*.qmd
 
 | Página | Qué cambiar |
 |---|---|
-| `es/index.qmd`, `en/index.qmd` | La franja final, desde la línea que termina en `{.franja-seminario}` hasta el botón. Se borra completa o se reemplaza por otra actividad |
+| `es/index.qmd`, `en/index.qmd` | La franja amarilla: `aviso`, en el encabezado, con las líneas que le siguen. Se borra completa o se reemplaza por otra actividad |
 | `es/actividades.qmd`, `en/activities.qmd` | El título "Próxima actividad" / "Next activity" y la `descripcion` |
 | `es/seminario-2027.qmd`, `en/seminar-2027.qmd` | Los textos en futuro y la `descripcion`. Quitar la inscripción. Agregar las presentaciones o fotos, con permiso de los expositores y de quienes aparecen |
 
