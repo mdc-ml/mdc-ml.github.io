@@ -6,7 +6,7 @@ inicio: true
 aviso: |
   **Seminario, 17 de marzo de 2027, Concepción.** Entrada gratuita, con inscripción previa.
 
-  [Inscribirse](https://docs.google.com/forms/d/e/1FAIpQLSd9Z9nGzsRCf3VSWcqglPUD1qiNQ4AOJ3qfsCBF-4mhMBcP3w/viewform){.boton} [Ver el programa](seminario-2027.qmd){.enlace}
+  [Ver detalles](seminario-2027.qmd){.enlace}
 descripcion: "Un hogar decide qué alimentos compra y cuánto gasta en cada uno. Una persona decide qué actividades realiza en el día y cuántas horas les dedica."
 ---
 

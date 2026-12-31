@@ -5,7 +5,7 @@ inicio: true
 aviso: |
   **Seminar, 17 March 2027, Concepción, Chile.** Free admission, with prior registration.
 
-  [Register](https://docs.google.com/forms/d/e/1FAIpQLSd9Z9nGzsRCf3VSWcqglPUD1qiNQ4AOJ3qfsCBF-4mhMBcP3w/viewform){.boton} [See the programme](seminar-2027.qmd){.enlace}
+  [See details](seminar-2027.qmd){.enlace}
 equivalente: ../es/index.qmd
 descripcion: "A household decides which foods to buy and how much to spend on each of them. A person decides which activities to do during the day and how many hours to spend on each."
 ---
